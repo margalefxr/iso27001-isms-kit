@@ -2,13 +2,13 @@
 
 [← Volver al README](../README.md)
 
-Así se ve el hilo conductor con datos. La organización es inventada: «Empresa Ejemplo, S.L.», una academia de idiomas con una sola sede. Todo lo que sale aquí está también en las filas de ejemplo de la [hoja](../plantillas/hoja_sgsi_iso27001.xlsx).
+Una cadena completa con los datos del caso. La organización es inventada: «Empresa Ejemplo, S.L.», una academia de idiomas con una sola sede. Todo lo que sale aquí está también en las filas de ejemplo de la [hoja](../plantillas/hoja_sgsi_iso27001.xlsx).
 
-Lo que mira un auditor es esto: coger un control cualquiera y poder ir hacia atrás hasta el motivo y hacia delante hasta la prueba.
+Un auditor suele coger un control al azar y pedir que le enseñes de dónde sale y qué prueba hay de que se hace. Esto es lo que habría que enseñarle para A.7.5.
 
-## La cadena, eslabón a eslabón
+## Paso a paso
 
-| Eslabón | Contenido | Pestaña de la hoja | Pregunta de control |
+| Paso | Contenido | Pestaña de la hoja | Pregunta de control |
 |---|---|---|---|
 | Contexto | Las familias pueden pedir ver los exámenes durante el curso | (documento de contexto) | ¿Este asunto llega a algún riesgo, objetivo o requisito? |
 | Activo | EJ-03, exámenes corregidos en papel. Dueño: profesorado. Integridad 4 de 5 | Activos | ¿Tiene dueño e importancia? |
@@ -20,7 +20,7 @@ Lo que mira un auditor es esto: coger un control cualquiera y poder ir hacia atr
 
 ## Una segunda cadena, todavía abierta
 
-| Eslabón | Contenido |
+| Paso | Contenido |
 |---|---|
 | Asunto | Los portátiles salen del centro en las excursiones |
 | Activo | EJ-02, portátiles de aula. Disponibilidad 3 de 5 |
@@ -29,12 +29,10 @@ Lo que mira un auditor es esto: coger un control cualquiera y poder ir hacia atr
 | Medida | Etiqueta, cifrado del disco y hoja de préstamo. Riesgo previsto: 2 × 1 = 2, bajo |
 | Prueba | Falta |
 
-La pestaña Hilo marca esta cadena como incompleta y dice que el primer eslabón que falta es la prueba. Hasta que exista un registro con fecha, el control no se puede dar por cumplido: se queda como «parcial» en la declaración de aplicabilidad y la tarea sigue abierta en el plan.
+La pestaña Hilo marca esta cadena como incompleta y dice que lo primero que falta es la prueba. Hasta que exista un registro con fecha, el control no se puede dar por cumplido: se queda como «parcial» en la declaración de aplicabilidad y la tarea sigue abierta en el plan.
 
-## Por qué importa
+## Para qué la uso
 
-- Si se escribe la política antes de mirar los riesgos, luego no hay forma de explicar por qué se eligió cada control.
-- Si un control está en la declaración sin ningún riesgo ni obligación detrás, sobra o falta un riesgo.
-- Si una medida no tiene prueba, para un auditor no existe.
+Para revisar antes de entregar. Si un control está en la declaración de aplicabilidad sin ningún riesgo ni obligación detrás, o sobra el control o me he dejado un riesgo. Y una medida sin un registro con fecha no la puedo defender en una auditoría.
 
 [← Volver al README](../README.md)

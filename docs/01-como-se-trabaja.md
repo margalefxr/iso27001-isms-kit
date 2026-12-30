@@ -1,6 +1,6 @@
 # Cómo se trabaja
 
-Antes de empezar, método por fases, hilo conductor, plan de ocho semanas y guía de estilo.
+Antes de empezar, método por fases, trazabilidad de cada control, plan de ocho semanas y guía de estilo.
 
 [← Volver al README](../README.md) · [Cómo se trabaja](01-como-se-trabaja.md) · [Orden y documentos](02-orden-y-documentos.md) · [Plantillas del SGSI](03-plantillas-sgsi.md) · [Comprobar y mejorar](04-comprobar-y-mejorar.md) · [Contarlo y cerrarlo](05-contarlo-y-cerrarlo.md) · [Extras](06-extras.md)
 
@@ -8,7 +8,7 @@ Antes de empezar, método por fases, hilo conductor, plan de ocho semanas y guí
 
 ## 1. Antes de empezar
 
-Lo que se deja claro el primer día evita la mayoría de problemas del último.
+Esto conviene dejarlo escrito el primer día.
 
 | **Campo**                                                       | **Contenido** |
 |-----------------------------------------------------------------|---------------|
@@ -68,9 +68,9 @@ El orden importa: cada documento usa lo que sale del anterior. Si se empieza por
 | Fallo técnico     | Un punto débil en un sistema o en su configuración                        | Plan de tratamiento, con responsable técnico |
 | Riesgo de negocio | Lo que podría pasar y cuánto daño haría                                   | Registro de riesgos                          |
 
-## 3. El hilo conductor
+## 3. De dónde sale cada control
 
-Es lo que mira un auditor: coger cualquier control y poder ir hacia atrás hasta el motivo, y hacia delante hasta la prueba. Si se rompe un eslabón, lo demás no se sostiene.
+Un auditor coge un control cualquiera y pide ver de dónde sale y qué prueba hay de que se hace. Cada paso de esta tabla usa lo que sale del anterior, y si falta uno el control queda sin justificar.
 
 | **Paso**                          | **Qué sale**                                    | **Qué usa de lo anterior**                         | **Pregunta de control**                                                |
 |-----------------------------------|-------------------------------------------------|----------------------------------------------------|------------------------------------------------------------------------|
@@ -85,7 +85,7 @@ Es lo que mira un auditor: coger cualquier control y poder ir hacia atrás hasta
 
 Ejemplo de una cadena completa, inventada:
 
-| **Eslabón**                  | **Contenido**                                                           |
+| **Paso**                     | **Contenido**                                                           |
 |------------------------------|-------------------------------------------------------------------------|
 | *Ejemplo ficticio: Contexto* | *Las familias pueden pedir ver los exámenes durante el curso.*          |
 | *Ejemplo ficticio: Activo*   | *EJ-03, exámenes corregidos en papel. Dueño: profesorado.*              |

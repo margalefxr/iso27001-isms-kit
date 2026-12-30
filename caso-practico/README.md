@@ -2,7 +2,7 @@
 
 [← Volver al README](../README.md)
 
-Un caso completo, de principio a fin, con las decisiones explicadas. La organización es inventada y los números también. Lo que importa es el razonamiento: por qué se trata cada riesgo, qué se descarta, cuánto cuesta y qué controles quedan fuera.
+Un SGSI completo para una organización pequeña, con el motivo de cada decisión. La academia es inventada y los números también. He intentado que se vea por qué se trata cada riesgo, qué descarté, cuánto cuesta y qué controles dejo fuera.
 
 ## 1. La organización
 
@@ -72,11 +72,11 @@ Escala de 1 a 5 para probabilidad e impacto. Riesgo = probabilidad × impacto. N
 
 **Coste del primer año:** 200 € y unas 20 horas internas, más 2 horas al año para revisar al proveedor.
 
-**Por qué R05 se acepta en alto.** El contrato reparte responsabilidades, pero no hace menos probable que el proveedor sufra una fuga. Las medidas razonables están puestas y la siguiente opción, cambiar de proveedor, no lo arregla. La dirección lo sabe, lo acepta por escrito y se revisa cada año. Es preferible a fingir que el contrato baja el riesgo.
+**Por qué R05 se acepta en alto.** El contrato reparte responsabilidades, pero no hace menos probable que el proveedor sufra una fuga. Las medidas razonables están puestas y la siguiente opción, cambiar de proveedor, no lo arregla. La dirección lo sabe, lo acepta por escrito y se revisa cada año. Prefiero dejarlo en alto y firmado que bajarlo en la hoja por tener un contrato.
 
 ## 6. Declaración de aplicabilidad: extracto
 
-Los 93 controles van en la [hoja](../plantillas/hoja_sgsi_iso27001.xlsx). Estos son los que mejor muestran el criterio.
+Los 93 controles van en la [hoja](../plantillas/hoja_sgsi_iso27001.xlsx). Aquí van los que tienen más que explicar.
 
 | Control | ¿Aplica? | Motivo |
 |---|---|---|
@@ -100,7 +100,7 @@ Si mañana la academia hiciera su propia aplicación, A.8.4 y los controles de d
 |---|---|---|---|
 | Segundo factor obligatorio desde el 1 de marzo | Sí, para todas las cuentas sin excepción | 0 € | R01 sigue en crítico: una sola contraseña robada basta para engañar a las familias |
 | Separar la Wi-Fi de alumnos | Sí, en la próxima visita del técnico | 120 € | R03 sigue en alto |
-| Aceptar el riesgo residual del proveedor (R05) | Aceptar por escrito y revisar cada año | 2 h al año | Quedaría un riesgo alto sin dueño, que es lo primero que señala un auditor |
+| Aceptar el riesgo residual del proveedor (R05) | Aceptar por escrito y revisar cada año | 2 h al año | Quedaría un riesgo alto sin dueño ni firma, y un auditor lo señalaría |
 
 ## 8. Cómo se sabrá que funciona
 
@@ -118,6 +118,6 @@ Si mañana la academia hiciera su propia aplicación, A.8.4 y los controles de d
 - La fase que se describe es la documental: los residuales son previsiones hasta que las medidas funcionen y haya registros.
 - No es asesoramiento legal. Lo que toca a protección de datos lo revisa un profesional.
 
-Cada documento de este caso se puede montar con las [plantillas del kit](../docs/03-plantillas-sgsi.md), y la cadena de la gotera (R07 aquí, EJ-R2 en la hoja) está explicada paso a paso en el [ejemplo de hilo conductor](../docs/ejemplo-cadena-completa.md).
+Cada documento de este caso se puede montar con las [plantillas del kit](../docs/03-plantillas-sgsi.md), y la cadena de la gotera (R07 aquí, EJ-R2 en la hoja) está explicada paso a paso en el [ejemplo de cadena completa](../docs/ejemplo-cadena-completa.md).
 
 [← Volver al README](../README.md)
