@@ -1,6 +1,10 @@
 # SGSI ISO/IEC 27001:2022: caso práctico y kit
 
-Cómo se prepara la documentación de un SGSI y, sobre todo, cómo se decide: qué riesgos se tratan, cuáles se aceptan, qué alternativas se descartan, cuánto cuesta y qué controles quedan fuera.
+Cómo se documenta un sistema de gestión de seguridad de la información (SGSI, en inglés ISMS) según ISO/IEC 27001:2022. Y, sobre todo, cómo se decide: qué riesgos se tratan, cuáles se aceptan, cuánto cuesta y qué controles quedan fuera.
+
+- **Qué hice yo:** el método, las plantillas, la hoja de cálculo y el caso práctico, en diciembre de 2026.
+- **Cómo comprobarlo:** abre el caso práctico y sigue cualquier riesgo hasta su control y su coste. La hoja calcula los niveles sola.
+- **Aviso:** la organización del caso es inventada. No es la documentación de ninguna empresa real.
 
 ## Empieza por aquí: el caso práctico
 
@@ -9,12 +13,12 @@ Cómo se prepara la documentación de un SGSI y, sobre todo, cómo se decide: qu
 - 8 activos valorados con MAGERIT v3 y 10 riesgos puntuados con lo que hay hoy.
 - Para cada riesgo, la medida elegida, su coste, la alternativa descartada y el motivo.
 - Un riesgo alto que la dirección acepta por escrito, y por qué es mejor que fingir que un contrato lo baja.
-- Extracto de la declaración de aplicabilidad con controles excluidos y otros que se aplican en versión ligera.
+- Extracto de la declaración de aplicabilidad (SoA: los 93 controles, cada uno con su motivo). Incluye controles excluidos y otros en versión ligera.
 - Coste total del primer año (200 € y unas 20 horas) y cómo se medirá si funciona.
 
 ## Lo que hay detrás: el kit
 
-Un documento Word con 37 apartados y una hoja de cálculo de 19 pestañas para hacer lo mismo en cualquier organización pequeña. El kit está montado alrededor de una idea: cada control de la declaración de aplicabilidad tiene que poder seguirse hacia atrás hasta un riesgo y un activo, y hacia delante hasta una medida y una prueba con fecha. La hoja avisa cuando falta un eslabón.
+Un documento Word con 37 apartados y una hoja de cálculo de 19 pestañas, para hacer lo mismo en cualquier organización pequeña. La idea central: cada control elegido se sigue hacia atrás hasta un riesgo y un activo. Y hacia delante, hasta una medida y una prueba con fecha. La hoja avisa cuando falta un eslabón.
 
 > *English summary: a worked ISO/IEC 27001:2022 case (a fictitious 25-person language school: asset valuation, 10 scored risks, treatment options with costs and rejected alternatives, a documented residual-risk acceptance, SoA exclusions with rationale) plus the method behind it: a 37-section template guide and a 19-tab workbook with a traceability tab that flags broken context → asset → risk → control → evidence chains. Spanish. All data is fictitious; no text of the standard is reproduced.*
 
@@ -75,7 +79,14 @@ Los ficheros para trabajar están en [`plantillas/`](plantillas/): el [kit en Wo
 
 ## Marcos de referencia
 
-ISO/IEC 27001:2022 con la enmienda 1:2024, que añade el cambio climático al contexto (cláusulas 4 a 10 y Anexo A) · ISO/IEC 27002:2022 para interpretar los controles · ISO/IEC 27005:2022 para riesgos por escenarios · MAGERIT v3 para la valoración de activos · RGPD y LOPDGDD · NIS2 y ENS (RD 311/2022) como análisis de aplicabilidad. Revisado en diciembre de 2026.
+Revisados en diciembre de 2026.
+
+- ISO/IEC 27001:2022 con la enmienda 1:2024, que añade el cambio climático al contexto. Cláusulas 4 a 10 y Anexo A.
+- ISO/IEC 27002:2022, para interpretar los controles.
+- ISO/IEC 27005:2022, para riesgos por escenarios.
+- MAGERIT v3, para valorar activos.
+- RGPD y LOPDGDD.
+- NIS2 y Esquema Nacional de Seguridad (ENS, RD 311/2022), como análisis de aplicabilidad.
 
 ## Lo que no es
 
