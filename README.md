@@ -1,10 +1,22 @@
-# Kit SGSI ISO/IEC 27001:2022
+# SGSI ISO/IEC 27001:2022: caso práctico y kit
 
-Método y plantillas para preparar la documentación de un sistema de gestión de seguridad de la información (SGSI) de una organización pequeña, desde el primer día hasta la entrega a la dirección. Son un documento Word con 37 apartados y una hoja de cálculo de 19 pestañas que se rellenan juntos.
+Cómo se prepara la documentación de un SGSI y, sobre todo, cómo se decide: qué riesgos se tratan, cuáles se aceptan, qué alternativas se descartan, cuánto cuesta y qué controles quedan fuera.
 
-**En 30 segundos:** cada control que se elige en la declaración de aplicabilidad tiene que poder seguirse hacia atrás hasta un riesgo y un activo, y hacia delante hasta una medida y una prueba con fecha. El kit está montado alrededor de esa cadena, y la hoja avisa cuando falta un eslabón.
+## Empieza por aquí: el caso práctico
 
-> *English summary: an ISO/IEC 27001:2022 ISMS documentation kit (Spanish). A 37-section method and template guide plus a 19-tab workbook covering asset inventory, MAGERIT-based risk scoring, a 93-control Statement of Applicability, a traceability tab that flags broken context → asset → risk → control → evidence chains, gap and decision logs, an internal audit checklist and a management traffic-light summary. All examples are fictitious; no text of the standard is reproduced.*
+**[Caso práctico: el SGSI de una academia de idiomas](caso-practico/README.md)**. Una organización inventada de 25 personas, de punta a punta:
+
+- 8 activos valorados con MAGERIT v3 y 10 riesgos puntuados con lo que hay hoy.
+- Para cada riesgo, la medida elegida, su coste, la alternativa descartada y el motivo.
+- Un riesgo alto que la dirección acepta por escrito, y por qué es mejor que fingir que un contrato lo baja.
+- Extracto de la declaración de aplicabilidad con controles excluidos y otros que se aplican en versión ligera.
+- Coste total del primer año (200 € y unas 20 horas) y cómo se medirá si funciona.
+
+## Lo que hay detrás: el kit
+
+Un documento Word con 37 apartados y una hoja de cálculo de 19 pestañas para hacer lo mismo en cualquier organización pequeña. El kit está montado alrededor de una idea: cada control de la declaración de aplicabilidad tiene que poder seguirse hacia atrás hasta un riesgo y un activo, y hacia delante hasta una medida y una prueba con fecha. La hoja avisa cuando falta un eslabón.
+
+> *English summary: a worked ISO/IEC 27001:2022 case (a fictitious 25-person language school: asset valuation, 10 scored risks, treatment options with costs and rejected alternatives, a documented residual-risk acceptance, SoA exclusions with rationale) plus the method behind it: a 37-section template guide and a 19-tab workbook with a traceability tab that flags broken context → asset → risk → control → evidence chains. Spanish. All data is fictitious; no text of the standard is reproduced.*
 
 ## El hilo conductor
 
@@ -20,7 +32,7 @@ flowchart LR
     H -. cambia .-> D
 ```
 
-Cada paso usa lo que sale del anterior y tiene una pregunta de control. Por ejemplo, en riesgos: *¿algún activo crítico no tiene ningún riesgo?* En la declaración de aplicabilidad: *¿cada control elegido apunta a un riesgo o a una obligación?* Hay una [cadena completa de ejemplo](docs/ejemplo-cadena-completa.md), con una academia inventada, de punta a punta.
+Cada paso usa lo que sale del anterior y tiene una pregunta de control. Por ejemplo, en riesgos: *¿algún activo crítico no tiene ningún riesgo?* En la declaración de aplicabilidad: *¿cada control elegido apunta a un riesgo o a una obligación?* La [cadena de ejemplo](docs/ejemplo-cadena-completa.md) recorre un riesgo del caso eslabón a eslabón.
 
 ## Qué hay dentro
 
@@ -68,7 +80,7 @@ ISO/IEC 27001:2022 con la enmienda 1:2024, que añade el cambio climático al co
 ## Lo que no es
 
 - **No es la norma.** Los requisitos se citan por su número con una explicación propia. Para trabajar hace falta tener la norma comprada.
-- **No es la documentación de ninguna organización.** «Empresa Ejemplo, S.L.» es una academia de idiomas inventada y todos sus datos son ficticios.
+- **No es la documentación de ninguna organización.** «Empresa Ejemplo, S.L.» es una academia de idiomas inventada; sus datos y costes son ficticios y orientativos.
 - **No certifica.** Prepara la documentación; la certificación la da una entidad acreditada después de auditar.
 - **No es asesoramiento legal.** Las partes legales son listas de comprobación.
 
