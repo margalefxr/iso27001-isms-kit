@@ -10,7 +10,7 @@ El método, las plantillas, la hoja de cálculo y el caso los hice yo en diciemb
 
 - 8 activos valorados con MAGERIT v3 y 10 riesgos puntuados con lo que hay hoy.
 - Para cada riesgo, la medida elegida, su coste, la alternativa que descarté y por qué.
-- Un riesgo alto (R05, fuga en el proveedor de la aplicación de matrículas) que la dirección acepta por escrito en vez de darlo por bajado con un contrato.
+- Un riesgo alto (R05, fuga en el proveedor de la aplicación de matrículas) que la dirección acepta por escrito y revisa cada año.
 - Un extracto de la declaración de aplicabilidad (SoA) con controles excluidos y otros en versión ligera, cada uno con su motivo. Los 93 están en la hoja.
 - El coste del primer año (200 € y unas 20 horas) y los indicadores para ver si funciona.
 

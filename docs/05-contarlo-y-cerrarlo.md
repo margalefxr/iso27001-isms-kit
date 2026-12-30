@@ -129,7 +129,7 @@ Se cuenta qué puede pasarle al negocio y qué se pide. El detalle técnico va a
 
 ## 33. Acuerdo de confidencialidad: puntos que mirar (A.6.6)
 
-No es un contrato listo para firmar. Es la lista de lo que hay que encontrar en él, y lo revisa un abogado.
+Es la lista de lo que hay que encontrar en el contrato, y el contrato lo revisa un abogado.
 
 | **Punto**                         | **Qué comprobar**                                                    |
 |-----------------------------------|----------------------------------------------------------------------|

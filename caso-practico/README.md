@@ -72,7 +72,7 @@ Escala de 1 a 5 para probabilidad e impacto. Riesgo = probabilidad × impacto. N
 
 **Coste del primer año:** 200 € y unas 20 horas internas, más 2 horas al año para revisar al proveedor.
 
-**Por qué R05 se acepta en alto.** El contrato reparte responsabilidades, pero no hace menos probable que el proveedor sufra una fuga. Las medidas razonables están puestas y la siguiente opción, cambiar de proveedor, no lo arregla. La dirección lo sabe, lo acepta por escrito y se revisa cada año. Prefiero dejarlo en alto y firmado que bajarlo en la hoja por tener un contrato.
+**Por qué R05 se acepta en alto.** El contrato reparte responsabilidades, pero no hace menos probable que el proveedor sufra una fuga. Las medidas razonables están puestas y la siguiente opción, cambiar de proveedor, no lo arregla. La dirección lo sabe, lo acepta por escrito y se revisa cada año. Por eso se queda en alto, con la firma de la dirección.
 
 ## 6. Declaración de aplicabilidad: extracto
 
